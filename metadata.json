@@ -1,0 +1,6 @@
+{
+  "name": "Aurelia Estates",
+  "description": "International luxury real estate brokerage and property advisory offering curated residential residences, commercial assets, interactive map search, and private client services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
